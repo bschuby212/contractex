@@ -257,7 +257,7 @@ const html=f=>p=>{const s=document.createElement("span");s.innerHTML=f(p.data);s
 const col=(id,name,f,o)=>({colId:id,headerName:name,cellRenderer:html(f),valueGetter:p=>f(p.data),sortable:false,suppressMovable:true,resizable:true,...o});
 const bad=t=>({bad:p=>t(issues(p.data))}),can=()=>performance.now()>lock,member={editable:can,cellClass:"ed",cellEditor:MemberEditor,cellEditorPopup:true};
 const COLS=[
-  col("cn","Contract name",vCn,{flex:1,minWidth:120,editable:can,cellClass:"ed",cellEditor:FieldEditor,cellEditorParams:{k:"cn"}}),
+  col("cn","Contract name",vCn,{flex:1,minWidth:120}),
   col("psa","PSA name",vPsa,{flex:1,minWidth:120,...member,cellClassRules:bad(i=>i.includes("name"))}),
   col("mid","MID",vMid,{width:150,...member,cellClassRules:bad(badMid)}),
   col("exp","Expiration",vExp,{width:134,editable:can,cellClass:"ed",cellEditor:FieldEditor,cellEditorParams:{k:"exp"},cellClassRules:bad(i=>i.includes("noexp"))})];

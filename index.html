@@ -1,13 +1,12 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=1280">
-<title>Contract Exclusions prototype</title>
-<link rel="stylesheet" href="styles.css"></head><body>
-<div class="proto" role="group" aria-label="Prototype version"><span>Prototype</span><button data-v="a">A: All four fields</button><button data-v="b">B: Only the field to fix</button></div>
-<div class="app"><nav aria-label="Main"><div class="logo">Vizient</div><ul><li>Overview</li><li>Contract Review</li><li aria-current="page">Contract Exclusions</li><li>Suppliers</li><li>Reporting</li></ul></nav>
-<main><header><div><h1>Contract Exclusions</h1><p>Press Ganey · SV8347 · Exhibit E</p></div><span id="saved" class="note"></span></header><div class="work">
-<section class="doc" aria-label="Contract"><div class="bar"><button id="pp" aria-label="Previous page">‹</button><span id="pn"></span><button id="np" aria-label="Next page">›</button><button id="zo" aria-label="Zoom out">−</button><span id="zv">100%</span><button id="zi" aria-label="Zoom in">+</button><button class="s" id="back" hidden></button></div><div id="pages" tabindex="0" aria-label="Contract pages"></div></section>
-<div class="split" role="separator" tabindex="0" aria-orientation="vertical" aria-label="Resize contract" title="Drag to resize the contract"></div>
-<section class="list" aria-label="Exclusions"><div class="tools"><input id="q" type="search" placeholder="Search name or MID" aria-label="Search member name or MID"><div id="filters"></div></div><div id="rows"></div></section>
-</div></main></div><div id="live" class="sr" aria-live="polite"></div>
-<script src="vendor/ag-grid-community.min.js"></script>
-<script src="app.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1280" />
+    <title>Contract Exclusions</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
